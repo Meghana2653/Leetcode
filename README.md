@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Meghana2653/Leetcode/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Meghana2653/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Meghana2653/Leetcode/tree/master/2223-sum-of-scores-of-built-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Meghana2653/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Meghana2653/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0636-exclusive-time-of-functions](https://github.com/Meghana2653/Leetcode/tree/master/0636-exclusive-time-of-functions) |
 | [0739-daily-temperatures](https://github.com/Meghana2653/Leetcode/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Meghana2653/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Meghana2653/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/Meghana2653/Leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Meghana2653/Leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Meghana2653/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Meghana2653/Leetcode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 ## Design
 |  |
