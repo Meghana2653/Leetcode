@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Meghana2653/Leetcode/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/Meghana2653/Leetcode/tree/master/0223-rectangle-area) |
 | [0263-ugly-number](https://github.com/Meghana2653/Leetcode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Meghana2653/Leetcode/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Meghana2653/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0523-continuous-subarray-sum](https://github.com/Meghana2653/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0633-sum-of-square-numbers](https://github.com/Meghana2653/Leetcode/tree/master/0633-sum-of-square-numbers) |
@@ -575,4 +576,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Meghana2653/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Meghana2653/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
